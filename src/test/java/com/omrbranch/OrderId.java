@@ -80,4 +80,10 @@ public static void main(String[] args) throws InterruptedException {
     System.out.println(text);
     driver.quit();
     }
+ private void git() {
+System.out.println("git");
+}
+ private void hub() {
+System.out.println("hub");
+}
 }
